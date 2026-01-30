@@ -1,0 +1,17 @@
+/target/
+*.log
+*.env
+
+# IDE
+/.idea/
+/.vscode/
+/.settings/
+/.classpath
+/.project
+
+# OS
+.DS_Store
+
+# Secrets
+application-local.yml
+application-local.properties
